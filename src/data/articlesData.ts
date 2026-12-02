@@ -1,3 +1,6 @@
+import fatigueImage from '../src/assets/images/article_fatigue_morning_1796029857278.jpg';
+import sleepImage from '../src/assets/images/article_sleep_rest_1796029857395.jpg';
+import boundariesImage from '../src/assets/images/article_boundaries_space_1796029857665.jpg';
 export interface EditorialArticle {
   id: string;
   title: string;
@@ -24,7 +27,7 @@ export const EDITORIAL_ARTICLES: EditorialArticle[] = [
     readTimeMinutes: 4,
     publishedDate: '2026 оны 11-р сар',
     author: 'С. Номин',
-    imagePath: '/src/assets/images/article_fatigue_morning_1796029857278.jpg',
+    imagePath: fatigueImage,
     imageCaption: 'Зураг 2 — Өглөөний нам гүм ба бодлоо цэгцлэх цаг',
     pullQuote:
       'Тархи жижиг шийдвэр бүрийг, дутуу орхисон бодол бүрийг чимээгүйхэн боловсруулж байдаг учраас сэтгэлийн ядрал заримдаа биеийнхээс ч хүнд байдаг.',
@@ -49,7 +52,7 @@ export const EDITORIAL_ARTICLES: EditorialArticle[] = [
     readTimeMinutes: 3,
     publishedDate: '2026 оны 11-р сар',
     author: 'Б. Тэмүүлэн',
-    imagePath: '/src/assets/images/article_sleep_rest_1796029857395.jpg',
+    imagePath: sleepImage,
     imageCaption: 'Зураг 3 — Үүрийн цэвэр гэрэл ба бие махбодын сэргэлт',
     pullQuote:
       'Нойр бол зүгээр нэг амрах хугацаа биш; энэ нь тархи өдрийн сэтгэл хөдлөлөө угааж цэвэрлэдэг шөнийн засвар юм.',
@@ -74,7 +77,7 @@ export const EDITORIAL_ARTICLES: EditorialArticle[] = [
     readTimeMinutes: 4,
     publishedDate: '2026 оны 10-р сар',
     author: 'Г. Анужин',
-    imagePath: '/src/assets/images/article_boundaries_space_1796029857665.jpg',
+    imagePath: boundariesImage,
     imageCaption: 'Зураг 4 — Тэнцвэртэй орон зай ба зөөлөн хил хязгаар',
     pullQuote:
       'Бусдад эелдгээр «Үгүй» гэж хэлэх нь өөрийнхөө «Тийм» гэсэн үгийг илүү үнэ цэнтэй, чин сэтгэлийн болгодог.',
