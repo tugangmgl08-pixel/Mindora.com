@@ -5,7 +5,7 @@ import { Footer } from './components/Footer';
 import { EditorialImage } from './components/EditorialImage';
 import { TestRunner } from './components/TestRunner';
 import { ArticleReader } from './components/ArticleReader';
-import {
+import heroImage from './assets/images/hero_calm_editorial_1796029855666.jpg';
   PSYCHOLOGY_TESTS,
   type SavedTestResult,
   type TestCategory,
@@ -251,7 +251,7 @@ export default function App() {
                   <div className="flex h-full flex-col">
                     <div className="relative flex-1 overflow-hidden rounded-xl border border-neutral-200/80 bg-[#F1F1EE] min-h-[280px] sm:min-h-[360px]">
                       <img
-                        src="/src/assets/images/hero_calm_editorial_1796029855666.jpg"
+                        src={heroImage}
                         alt="Өглөөний намуухан гэрэлтэй өрөө ба вааран дахь ургамал"
                         referrerPolicy="no-referrer"
                         className="h-full w-full object-cover"
