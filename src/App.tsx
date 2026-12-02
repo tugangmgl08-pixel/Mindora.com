@@ -5,7 +5,7 @@ import { Footer } from './components/Footer';
 import { EditorialImage } from './components/EditorialImage';
 import { TestRunner } from './components/TestRunner';
 import { ArticleReader } from './components/ArticleReader';
-import heroImage from './assets/images/hero_calm_editorial_1796029855666.jpg';
+import heroImage from './src/assets/images/hero_calm_editorial_1796029855666.jpg';
 import {
   PSYCHOLOGY_TESTS,
   type SavedTestResult,
